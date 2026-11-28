@@ -60,6 +60,7 @@
 
 - [IVR Studio](https://miavazzo.github.io/ivrstudio-website/) FreePBX module to generate professional IVR audio with neural Text-to-Speech (Edge-TTS /
 ElevenLabs) and YouTube background music. Exports to .ulaw (Asterisk) and .wav (FreeSWITCH). Free tier available.
+- [Agent Desk](https://github.com/yellowstake/agent-desk) MCP server and Node.js library that checks US outbound calls and texts against TCPA, Do Not Call and state calling-hours rules, with NANPA number lookups for carrier and line type.
 
 ## Reading
 
