@@ -20,6 +20,7 @@
 - [Signalwire](https://signalwire.com/)
 - [Voxbone](https://www.voxbone.com/)
 - [Vobiz](https://www.vobiz.ai/)
+- [60db](https://60db.ai/telephony)
 
 ## SIP Clients
 
