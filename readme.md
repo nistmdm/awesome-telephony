@@ -60,6 +60,7 @@
 
 - [IVR Studio](https://miavazzo.github.io/ivrstudio-website/) FreePBX module to generate professional IVR audio with neural Text-to-Speech (Edge-TTS /
 ElevenLabs) and YouTube background music. Exports to .ulaw (Asterisk) and .wav (FreeSWITCH). Free tier available.
+- [AI Voice Receptionist](https://github.com/sentdm-examples/ai-voice-receptionist) After-hours phone line on Sent Voice that triages tenant maintenance calls, logs a work order, texts the ticket number and puts emergencies through to an on-call number. Python, MIT licensed.
 
 ## Reading
 
