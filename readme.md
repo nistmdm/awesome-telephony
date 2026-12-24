@@ -41,6 +41,7 @@
 
 - [homer](https://github.com/sipcapture/homer) 100% Open-Source SIP / VoIP Packet Capture & Monitoring
 - [sngrep](https://github.com/irontec/sngrep) Ncurses SIP Messages flow viewer
+- [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) Browser tool that turns Cisco CUBE SIP debug output into a call ladder and shows which side ended the call
 
 ## Auditing
 
