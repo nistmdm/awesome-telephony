@@ -61,6 +61,8 @@
 - [IVR Studio](https://miavazzo.github.io/ivrstudio-website/) FreePBX module to generate professional IVR audio with neural Text-to-Speech (Edge-TTS /
 ElevenLabs) and YouTube background music. Exports to .ulaw (Asterisk) and .wav (FreeSWITCH). Free tier available.
 
+- [pbx-prompt-converter](https://github.com/founden-bot/pbx-prompt-converter) Browser and Node.js PBX audio converter (anti-aliased 8 kHz PCM/u-law/A-law WAV, 16 kHz WAV, Asterisk `.ulaw`/`.alaw`/`.sln16`) with free 2027 holiday recordings, Asterisk dialplans, and iCal calendars (MIT).
+
 ## Reading
 
 - [Asterisk: The Definitive Guide, 5th Edition](https://www.oreilly.com/library/view/asterisk-the-definitive/9781492031598/?)
