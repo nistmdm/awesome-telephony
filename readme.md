@@ -60,6 +60,7 @@
 
 - [IVR Studio](https://miavazzo.github.io/ivrstudio-website/) FreePBX module to generate professional IVR audio with neural Text-to-Speech (Edge-TTS /
 ElevenLabs) and YouTube background music. Exports to .ulaw (Asterisk) and .wav (FreeSWITCH). Free tier available.
+- [pbx-g711-wav](https://github.com/Siim/pbx-g711-wav) TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems. Runs in browsers and Node.js, MIT licensed.
 
 ## Reading
 
